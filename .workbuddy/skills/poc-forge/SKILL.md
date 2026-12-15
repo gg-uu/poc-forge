@@ -1,4 +1,3 @@
-[SKILL.md](https://github.com/user-attachments/files/36374458/SKILL.md)
 ---
 name: poc-forge
 description: |
